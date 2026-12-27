@@ -207,8 +207,10 @@
         <article class="product-card" style="--range-accent:${range.accent};--range-accent-soft:${range.accentSoft};">
           <div class="product-card-accent"></div>
           <div class="product-media">
-            <span class="product-badge-float">${escapeHtml(p.badge)}</span>
-            <span class="product-nutrients-pill">${escapeHtml(p.nutrientCount)}</span>
+            <div class="product-media-badges">
+              <span class="product-badge-float">${escapeHtml(p.badge)}</span>
+              <span class="product-nutrients-pill">${escapeHtml(p.nutrientCount)}</span>
+            </div>
             <a href="product.html?id=${encodeURIComponent(p.id)}" aria-label="View ${escapeHtml(p.fullTitle)}">
               <img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.fullTitle)}" loading="lazy" />
             </a>
@@ -322,7 +324,7 @@
           <p style="font-size:0.82rem;color:#07255a;background:#eef3fa;padding:10px 12px;border-radius:8px;margin-bottom:16px;border-left:3px solid #0d4596;">
             <strong>Original Pack Check &amp; NMRA Notice:</strong> Available in pharmacies, chemists &amp; supermarkets islandwide (online sales discontinued per new NMRA laws). Always check seals on <strong>both sides</strong> and the <strong>Sinhala tag on the front</strong>.
           </p>
-          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <div class="qv-actions">
             <a href="product.html?id=${encodeURIComponent(p.id)}" class="btn btn-primary btn-sm">View Full Nutritional Table</a>
             <a href="https://wa.me/${AGENT.whatsappNumber}?text=${waText}" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">Find Outlet / Verify on WhatsApp</a>
           </div>

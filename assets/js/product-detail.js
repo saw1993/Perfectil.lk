@@ -88,8 +88,10 @@
         <article class="product-card" style="--range-accent:${range.accent};--range-accent-soft:${range.accentSoft};">
           <div class="product-card-accent"></div>
           <div class="product-media">
-            <span class="product-badge-float">${escapeHtml(rel.badge)}</span>
-            <span class="product-nutrients-pill">${escapeHtml(rel.nutrientCount)}</span>
+            <div class="product-media-badges">
+              <span class="product-badge-float">${escapeHtml(rel.badge)}</span>
+              <span class="product-nutrients-pill">${escapeHtml(rel.nutrientCount)}</span>
+            </div>
             <a href="product.html?id=${encodeURIComponent(rel.id)}">
               <img src="${escapeHtml(rel.image)}" alt="${escapeHtml(rel.fullTitle)}" loading="lazy" />
             </a>
@@ -102,7 +104,7 @@
               <span class="spec-chip">${escapeHtml(rel.packSize)}</span>
               <span class="spec-chip">${escapeHtml(rel.dosageShort)}</span>
             </div>
-            <div class="product-actions" style="grid-template-columns:1fr;">
+            <div class="product-actions single-action">
               <a href="product.html?id=${encodeURIComponent(rel.id)}" class="btn btn-primary btn-sm">
                 View Full Product Details
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
@@ -309,7 +311,7 @@
             <h2>Other Formulations in ${escapeHtml(range.name)}</h2>
             <p>Compare sister products within the authorised ${escapeHtml(range.name)} range available in pharmacies, chemists &amp; supermarkets islandwide through SMM Halcyon (Pvt) Ltd.</p>
           </div>
-          <div class="products-grid" style="grid-template-columns:repeat(2,1fr);max-width:860px;margin:0 auto;">
+          <div class="products-grid related-products-grid">
             ${relatedCards}
           </div>
           <div style="text-align:center;margin-top:28px;">
@@ -317,6 +319,17 @@
           </div>
         </div>
       </section>
+
+      <!-- Mobile Sticky Bottom Action Bar -->
+      <div class="mobile-pdp-bar" role="region" aria-label="Quick product actions">
+        <a href="https://wa.me/${AGENT.whatsappNumber}?text=${waText}" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.86 9.86 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Z"/></svg>
+          Find Nearest Outlet
+        </a>
+        <a href="https://wa.me/${AGENT.whatsappNumber}?text=${waVerifyText}" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+          Verify Original
+        </a>
+      </div>
     `;
 
     // Bind PDP tabs
