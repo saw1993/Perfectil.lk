@@ -1,0 +1,35 @@
+# robots.txt for https://perfectil.lk/
+# Authorised Local Agent: SMM Halcyon (Pvt) Ltd, Colombo 05, Sri Lanka
+
+User-agent: *
+Allow: /
+Disallow: /registration/
+Disallow: /qr/
+
+# Explicitly welcome AI search & answer-engine crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://perfectil.lk/sitemap.xml
+

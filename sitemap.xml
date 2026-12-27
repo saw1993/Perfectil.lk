@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <url>
+    <loc>https://perfectil.lk/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://perfectil.lk/assets/images/products/perfectil-original.png</image:loc>
+      <image:title>Perfectil Original Tablets - Vitabiotics Sri Lanka</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://perfectil.lk/product.html?id=perfectil-original-tablets</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://perfectil.lk/assets/images/products/perfectil-original.png</image:loc>
+      <image:title>Perfectil Original Tablets (30 Tablets)</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://perfectil.lk/product.html?id=perfectil-hair-tablets</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://perfectil.lk/assets/images/products/perfectil-hair.png</image:loc>
+      <image:title>Perfectil Hair Extra Support Tablets (60 Tablets)</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://perfectil.lk/product.html?id=perfectil-platinum-radiance-tablets</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://perfectil.lk/assets/images/products/perfectil-platinum-radiance.png</image:loc>
+      <image:title>Perfectil Platinum Radiance Tablets</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://perfectil.lk/product.html?id=wellwoman-original-tablets</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://perfectil.lk/assets/images/products/wellwoman-original.png</image:loc>
+      <image:title>Wellwoman Original Capsules (30 Capsules)</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://perfectil.lk/product.html?id=wellwoman-50-tablets</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://perfectil.lk/assets/images/products/wellwoman-50.png</image:loc>
+      <image:title>Wellwoman 50+ Tablets (30 Tablets)</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://perfectil.lk/product.html?id=wellwoman-70-tablets</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://perfectil.lk/assets/images/products/wellwoman-70.png</image:loc>
+      <image:title>Wellwoman 70+ Tablets (30 Tablets)</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://perfectil.lk/product.html?id=wellman-original-tablets</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://perfectil.lk/assets/images/products/wellman-original.png</image:loc>
+      <image:title>Wellman Original Tablets (30 Tablets)</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://perfectil.lk/product.html?id=wellman-50-tablets</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://perfectil.lk/assets/images/products/wellman-50.png</image:loc>
+      <image:title>Wellman 50+ Tablets (30 Tablets)</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://perfectil.lk/product.html?id=wellman-70-tablets</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://perfectil.lk/assets/images/products/wellman-70.png</image:loc>
+      <image:title>Wellman 70+ Tablets (30 Tablets)</image:title>
+    </image:image>
+  </url>
+
+</urlset>
+

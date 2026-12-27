@@ -40,12 +40,68 @@
     const range = RANGES.find((r) => r.id === product.range) || RANGES[0];
     const related = PRODUCTS.filter((p) => p.range === product.range && p.id !== product.id);
 
-    // Update page metadata
+    // Update page metadata, canonical URL & OpenGraph tags
+    const canonicalUrl = `https://perfectil.lk/product.html?id=${encodeURIComponent(product.id)}`;
+    const imageUrl = `https://perfectil.lk/${product.image}`;
+    const seoDesc = `${product.fullTitle}: ${product.tagline} Available in pharmacies & supermarkets islandwide. Check seals on both sides & Sinhala tag on front. Authorised agent: SMM Halcyon (Pvt) Ltd, Colombo 05.`;
     document.title = `${product.fullTitle} | Vitabiotics® Sri Lanka — SMM Halcyon`;
     const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) {
-      metaDesc.setAttribute("content", `${product.fullTitle}: ${product.tagline} Available in pharmacies & supermarkets islandwide. Authorised agent: SMM Halcyon (Pvt) Ltd, Colombo 05.`);
-    }
+    if (metaDesc) metaDesc.setAttribute("content", seoDesc);
+    const canonical = document.getElementById("canonicalLink");
+    if (canonical) canonical.setAttribute("href", canonicalUrl);
+    const ogTitle = document.getElementById("ogTitle");
+    if (ogTitle) ogTitle.setAttribute("content", `${product.fullTitle} | Vitabiotics® Sri Lanka`);
+    const ogDesc = document.getElementById("ogDesc");
+    if (ogDesc) ogDesc.setAttribute("content", seoDesc);
+    const ogImage = document.getElementById("ogImage");
+    if (ogImage) ogImage.setAttribute("content", imageUrl);
+
+    // Inject structured Schema.org JSON-LD (Product + BreadcrumbList + FAQPage)
+    const oldSchema = document.getElementById("dynamicProductSchema");
+    if (oldSchema) oldSchema.remove();
+    const schemaEl = document.createElement("script");
+    schemaEl.type = "application/ld+json";
+    schemaEl.id = "dynamicProductSchema";
+    schemaEl.textContent = JSON.stringify({
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Product",
+          "name": product.fullTitle,
+          "description": product.summary,
+          "image": imageUrl,
+          "url": canonicalUrl,
+          "category": product.categoryTag,
+          "brand": { "@type": "Brand", "name": "Vitabiotics" },
+          "manufacturer": { "@type": "Organization", "name": "Vitabiotics Ltd", "url": "https://www.vitabiotics.com/" },
+          "sameAs": product.sourceUrl,
+          "additionalProperty": [
+            { "@type": "PropertyValue", "name": "Pack Size", "value": product.packSize },
+            { "@type": "PropertyValue", "name": "Daily Dosage", "value": product.dosageShort },
+            { "@type": "PropertyValue", "name": "Nutrients", "value": product.nutrientCount },
+            { "@type": "PropertyValue", "name": "Format", "value": product.format },
+            { "@type": "PropertyValue", "name": "Local Agent (Sri Lanka)", "value": "SMM Halcyon (Pvt) Ltd, No 274 Thimbirigasyaya Road, Colombo 05" }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://perfectil.lk/" },
+            { "@type": "ListItem", "position": 2, "name": range.name, "item": `https://perfectil.lk/?range=${encodeURIComponent(range.id)}#products` },
+            { "@type": "ListItem", "position": 3, "name": product.fullTitle, "item": canonicalUrl }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": product.faqs.map((f) => ({
+            "@type": "Question",
+            "name": f.q,
+            "acceptedAnswer": { "@type": "Answer", "text": f.a }
+          }))
+        }
+      ]
+    });
+    document.head.appendChild(schemaEl);
 
     // Update breadcrumb
     const bc = document.getElementById("pdpBreadcrumb");
